@@ -62,7 +62,6 @@ Doctor_Patient_Conversation_Assistant/
 ├── app.py
 ├── README.md
 ├── requirements.txt
-├── .env
 ├── .gitignore
 │
 ├── backend/
@@ -80,7 +79,7 @@ Doctor_Patient_Conversation_Assistant/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/AbhiGlitch/Doctor_Patient_Conversation_Assistant.git
 ```
 
 ### 2. Open the project folder
@@ -153,14 +152,16 @@ http://localhost:8501
 
 ## API Endpoints
 
-| Method | Endpoint | Description |
-|---|---|---|
-| GET | `/` | Check backend status |
-| POST | `/conversation` | Generate an AI conversation response |
-| POST | `/transcribe` | Convert voice input into text |
+| Method | Endpoint        | Description                          |
+| ------ | --------------- | ------------------------------------ |
+| GET    | `/`             | Check backend status                 |
+| POST   | `/conversation` | Generate an AI conversation response |
+| POST   | `/transcribe`   | Convert voice input into text        |
 
 ## Important Note
 
 This application provides general health information and conversation support only. It does not diagnose medical conditions or prescribe medicines.
 
 For serious or emergency symptoms, seek immediate medical attention. This project is a learning and demonstration application, not a substitute for professional medical care.
+
+**Conversation Memory:** Conversation history is maintained temporarily using in-memory storage. It resets when the backend server restarts.
